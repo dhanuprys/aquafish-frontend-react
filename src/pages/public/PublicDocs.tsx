@@ -78,7 +78,7 @@ export default function PublicDocs() {
       </motion.header>
 
       {/* Main Content */}
-      <main className="max-w-6xl mx-auto px-6 py-16 lg:flex lg:gap-20 items-start relative">
+      <main className="max-w-6xl mx-auto px-6 py-8 sm:py-16 lg:flex lg:gap-20 items-start relative">
         {/* Sidebar Nav */}
         <aside className="hidden lg:block w-48 shrink-0 sticky top-32">
           <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6 px-3">
@@ -120,10 +120,10 @@ export default function PublicDocs() {
         </aside>
 
         {/* Content Area */}
-        <div className="flex-1 max-w-3xl space-y-24 pb-32">
+        <div className="flex-1 max-w-3xl space-y-16 sm:space-y-24 pb-20 sm:pb-32">
           <section
             id="introduction"
-            className="flex flex-col md:flex-row items-center gap-10 scroll-mt-32"
+            className="flex flex-col md:flex-row items-center gap-6 sm:gap-10 scroll-mt-32"
           >
             <div className="flex-1 space-y-6">
               <AnimatedSection direction="up" delay={0.1}>
@@ -172,7 +172,7 @@ export default function PublicDocs() {
 
           <hr className="border-slate-100" />
 
-          <section id="authentication" className="space-y-8 scroll-mt-32">
+          <section id="authentication" className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32">
             <AnimatedSection direction="up">
               <h2 className="text-3xl font-bold tracking-tight">Autentikasi</h2>
               <p className="text-slate-600 text-base leading-relaxed mt-4">
@@ -230,7 +230,7 @@ export default function PublicDocs() {
 
           <hr className="border-slate-100" />
 
-          <section id="endpoints" className="space-y-8 scroll-mt-32">
+          <section id="endpoints" className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32">
             <AnimatedSection direction="up">
               <h2 className="text-3xl font-bold tracking-tight">Endpoints</h2>
             </AnimatedSection>
@@ -412,7 +412,7 @@ export default function PublicDocs() {
 
           {/* Footer CTA */}
           <AnimatedSection direction="up">
-            <div className="bg-slate-950 text-white p-12 rounded-3xl mt-20 flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl shadow-slate-900/20 border border-slate-800 relative overflow-hidden">
+            <div className="bg-slate-950 text-white p-8 md:p-12 rounded-3xl mt-20 flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl shadow-slate-900/20 border border-slate-800 relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-primary-600/10 to-transparent pointer-events-none"></div>
               <div className="relative z-10 text-center md:text-left">
                 <h3 className="text-2xl font-bold mb-2">

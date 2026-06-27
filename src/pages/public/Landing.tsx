@@ -260,7 +260,7 @@ export default function Landing() {
               Aqua<span className="text-primary-600">Fish</span>
             </span>
           </Link>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-3 sm:gap-6">
             <Link
               to="/public-access"
               className="hidden md:block text-sm text-slate-500 hover:text-slate-900 transition-colors font-medium"
@@ -275,7 +275,7 @@ export default function Landing() {
             </Link>
             <Link
               to="/register"
-              className="bg-primary-600 hover:bg-primary-700 text-white text-sm px-6 py-3 rounded-xl font-semibold transition-all shadow-md shadow-primary-600/20 hover:shadow-lg hover:shadow-primary-600/40 hover:-translate-y-0.5 active:translate-y-0 active:scale-95"
+              className="bg-primary-600 hover:bg-primary-700 text-white text-xs sm:text-sm px-4 py-2 sm:px-6 sm:py-3 rounded-xl font-semibold transition-all shadow-md shadow-primary-600/20 hover:shadow-lg hover:shadow-primary-600/40 hover:-translate-y-0.5 active:translate-y-0 active:scale-95"
             >
               Dapatkan Akses
             </Link>
@@ -328,7 +328,7 @@ export default function Landing() {
                   </span>
                 </span>
               </Link>
-              <div className="flex items-center gap-6">
+              <div className="flex items-center gap-3 sm:gap-6">
                 <Link
                   to="/public-access"
                   className={`hidden md:block text-sm font-medium transition-colors ${
@@ -351,7 +351,7 @@ export default function Landing() {
                 </Link>
                 <Link
                   to="/register"
-                  className={`text-sm px-4 py-2 rounded-lg font-semibold transition-colors shadow-sm hover:-translate-y-0.5 active:translate-y-0 active:scale-95 ${
+                  className={`text-xs sm:text-sm px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg font-semibold transition-colors shadow-sm hover:-translate-y-0.5 active:translate-y-0 active:scale-95 ${
                     isCtaInView
                       ? "bg-white text-blue-700 hover:bg-sky-50 shadow-white/20"
                       : "bg-primary-600 hover:bg-primary-700 text-white shadow-primary-600/20"
@@ -385,10 +385,10 @@ export default function Landing() {
         {/* Hero Text Content */}
         <div className="max-w-4xl mx-auto px-6 relative z-20 text-center flex flex-col items-center min-h-[85vh] justify-center">
           <AnimatedSection delay={0.3} direction="up" duration={0.8}>
-            <h1 className="text-5xl sm:text-6xl lg:text-[4.75rem] font-extrabold tracking-tight leading-[1.08] mb-7">
+            <h1 className="text-4xl sm:text-6xl lg:text-[4.75rem] font-extrabold tracking-tight leading-[1.08] mb-7">
               <span className="text-slate-900">Menganalisis Data Air</span>
               <br />
-              <span className="text-slate-400 font-semibold text-4xl sm:text-5xl lg:text-[3.25rem]">
+              <span className="text-slate-400 font-semibold text-3xl sm:text-5xl lg:text-[3.25rem]">
                 dengan{" "}
               </span>
               <span className="text-transparent inline-block bg-clip-text bg-gradient-to-r from-primary-600 via-cyan-500 to-primary-500 drop-shadow-sm pb-2">
@@ -414,7 +414,7 @@ export default function Landing() {
               >
                 <Link
                   to="/public-access"
-                  className="inline-flex items-center gap-2.5 bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-xl font-bold text-sm transition-all shadow-lg shadow-primary-600/20"
+                  className="inline-flex items-center gap-2.5 bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 sm:px-8 sm:py-4 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-lg shadow-primary-600/20"
                 >
                   Jelajahi API <ArrowRight className="w-4 h-4" />
                 </Link>
@@ -425,7 +425,7 @@ export default function Landing() {
               >
                 <Link
                   to="/register"
-                  className="inline-flex items-center gap-2.5 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-bold text-sm transition-all shadow-sm"
+                  className="inline-flex items-center gap-2.5 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-6 py-3 sm:px-8 sm:py-4 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-sm"
                 >
                   Buat Akun
                 </Link>
@@ -434,7 +434,7 @@ export default function Landing() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.85} direction="up">
-            <div className="flex justify-center items-center gap-12 mt-14 pt-8 border-t border-slate-200/60 backdrop-blur-sm bg-white/30 py-6 px-12 rounded-3xl">
+            <div className="flex flex-col sm:flex-row justify-center items-center gap-8 sm:gap-12 mt-14 pt-8 border-t border-slate-200/60 backdrop-blur-sm bg-white/30 py-6 px-6 sm:px-12 rounded-3xl">
               {[
                 { n: "74k+", l: "Titik Data" },
                 { n: "4", l: "Parameter" },
@@ -467,7 +467,7 @@ export default function Landing() {
             </div>
           </AnimatedSection>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {metrics.map((m, i) => (
               <AnimatedSection key={m.label} delay={0.15 * i} direction="up">
                 <motion.div
@@ -532,7 +532,7 @@ export default function Landing() {
 
             {/* Step 1: Collection */}
             <div className="relative flex flex-col md:flex-row items-center justify-between mb-24 group">
-              <div className="md:w-5/12 mb-8 md:mb-0 md:text-right pr-0 md:pr-12 pl-20 md:pl-0 relative">
+              <div className="md:w-5/12 mb-8 md:mb-0 md:text-right pr-0 md:pr-12 pl-16 sm:pl-20 md:pl-0 relative">
                 <div className="absolute -top-10 md:top-auto md:-bottom-10 left-12 md:left-auto md:-right-10 text-[100px] md:text-[140px] font-extrabold text-slate-100 opacity-60 z-[-1] pointer-events-none select-none tracking-tighter">
                   01
                 </div>
@@ -554,7 +554,7 @@ export default function Landing() {
 
               <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white border-4 border-primary-500 shadow-[0_0_0_4px_rgba(255,255,255,1)] z-10 transition-colors duration-500 group-hover:border-primary-600"></div>
 
-              <div className="md:w-5/12 pl-20 md:pl-12 w-full">
+              <div className="md:w-5/12 pl-16 sm:pl-20 md:pl-12 w-full">
                 <AnimatedSection direction="left" delay={0.4}>
                   <div className="bg-white p-4 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 transform group-hover:scale-105 transition-all duration-500 group-hover:shadow-primary-600/10">
                     <img
@@ -569,7 +569,7 @@ export default function Landing() {
 
             {/* Step 2: Processing */}
             <div className="relative flex flex-col md:flex-row items-center justify-between mb-24 group md:flex-row-reverse">
-              <div className="md:w-5/12 mb-8 md:mb-0 md:text-left pl-20 md:pl-12 relative">
+              <div className="md:w-5/12 mb-8 md:mb-0 md:text-left pl-16 sm:pl-20 md:pl-12 relative">
                 <div className="absolute -top-10 md:top-auto md:-bottom-10 right-auto md:-left-10 text-[100px] md:text-[140px] font-extrabold text-slate-100 opacity-60 z-[-1] pointer-events-none select-none tracking-tighter">
                   02
                 </div>
@@ -591,7 +591,7 @@ export default function Landing() {
 
               <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white border-4 border-cyan-500 shadow-[0_0_0_4px_rgba(255,255,255,1)] z-10 transition-colors duration-500 group-hover:border-cyan-600"></div>
 
-              <div className="md:w-5/12 pl-20 md:pr-12 md:pl-0 w-full">
+              <div className="md:w-5/12 pl-16 sm:pl-20 md:pr-12 md:pl-0 w-full">
                 <AnimatedSection direction="right" delay={0.4}>
                   <div className="bg-slate-900 p-8 rounded-3xl border border-slate-800 shadow-xl shadow-slate-900/20 transform group-hover:scale-105 transition-all duration-500 overflow-hidden relative min-h-[160px] flex items-center group-hover:shadow-cyan-600/10">
                     {/* Faux terminal processing */}
@@ -664,7 +664,7 @@ export default function Landing() {
 
             {/* Step 3: Analysis */}
             <div className="relative flex flex-col md:flex-row items-center justify-between mb-24 group">
-              <div className="md:w-5/12 mb-8 md:mb-0 md:text-right pr-0 md:pr-12 pl-20 md:pl-0 relative">
+              <div className="md:w-5/12 mb-8 md:mb-0 md:text-right pr-0 md:pr-12 pl-16 sm:pl-20 md:pl-0 relative">
                 <div className="absolute -top-10 md:top-auto md:-bottom-10 left-12 md:left-auto md:-right-10 text-[100px] md:text-[140px] font-extrabold text-slate-100 opacity-60 z-[-1] pointer-events-none select-none tracking-tighter">
                   03
                 </div>
@@ -686,7 +686,7 @@ export default function Landing() {
 
               <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white border-4 border-amber-500 shadow-[0_0_0_4px_rgba(255,255,255,1)] z-10 transition-colors duration-500 group-hover:border-amber-600"></div>
 
-              <div className="md:w-5/12 pl-20 md:pl-12 w-full">
+              <div className="md:w-5/12 pl-16 sm:pl-20 md:pl-12 w-full">
                 <AnimatedSection direction="left" delay={0.4}>
                   <div className="bg-white p-4 rounded-3xl border border-slate-100 shadow-xl shadow-amber-500/5 transform group-hover:scale-105 transition-all duration-500 group-hover:shadow-amber-500/10 flex justify-center">
                     <img
@@ -701,7 +701,7 @@ export default function Landing() {
 
             {/* Step 4: Distribution */}
             <div className="relative flex flex-col md:flex-row items-center justify-between group md:flex-row-reverse">
-              <div className="md:w-5/12 mb-8 md:mb-0 md:text-left pl-20 md:pl-12 relative">
+              <div className="md:w-5/12 mb-8 md:mb-0 md:text-left pl-16 sm:pl-20 md:pl-12 relative">
                 <div className="absolute -top-10 md:top-auto md:-bottom-10 right-auto md:-left-10 text-[100px] md:text-[140px] font-extrabold text-slate-100 opacity-60 z-[-1] pointer-events-none select-none tracking-tighter">
                   04
                 </div>
@@ -723,7 +723,7 @@ export default function Landing() {
 
               <div className="absolute left-8 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white border-4 border-primary-500 shadow-[0_0_0_4px_rgba(255,255,255,1)] z-10 transition-colors duration-500 group-hover:border-primary-600"></div>
 
-              <div className="md:w-5/12 pl-20 md:pr-12 md:pl-0 w-full">
+              <div className="md:w-5/12 pl-16 sm:pl-20 md:pr-12 md:pl-0 w-full">
                 <AnimatedSection direction="right" delay={0.4}>
                   <div className="bg-white p-4 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 transform group-hover:scale-105 transition-all duration-500 group-hover:shadow-primary-600/10 flex justify-center">
                     <img
@@ -775,7 +775,7 @@ export default function Landing() {
                 analisis lingkungan.
               </p>
 
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {[
                   { val: "Gratis", sub: "Akses API" },
                   { val: "100%", sub: "Data Terbuka" },
@@ -973,7 +973,7 @@ export default function Landing() {
                     </span>
                     <div className="w-10"></div>
                   </div>
-                  <div className="p-6 md:p-8 text-sm font-mono leading-relaxed overflow-x-auto min-h-[300px]">
+                  <div className="p-6 md:p-8 text-sm font-mono leading-relaxed overflow-x-auto min-h-[450px] md:min-h-[350px]">
                     <div className="text-slate-500 mb-4">
                       # Ambil data timeseries dari AquaFish Public API
                     </div>

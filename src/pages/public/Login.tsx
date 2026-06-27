@@ -61,7 +61,7 @@ export default function Login() {
         initial={{ opacity: 0, y: 40, scale: 0.95 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ type: 'spring', damping: 20, stiffness: 100 }}
-        className="w-full max-w-[460px] bg-white/80 backdrop-blur-xl p-10 rounded-[2.5rem] shadow-2xl shadow-primary-900/5 border border-white relative z-10"
+        className="w-full max-w-[460px] bg-white/80 backdrop-blur-xl p-6 sm:p-10 rounded-[2rem] sm:rounded-[2.5rem] shadow-2xl shadow-primary-900/5 border border-white relative z-10 mx-4 sm:mx-0"
       >
         <Link to="/" className="flex items-center justify-center gap-2 font-bold text-xl tracking-tight text-slate-900 mb-8">
           <motion.div 
