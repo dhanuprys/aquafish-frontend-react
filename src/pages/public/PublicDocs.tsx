@@ -141,7 +141,7 @@ export default function PublicDocs() {
                 <p className="text-slate-600 text-lg leading-relaxed font-medium">
                   Selamat datang di dokumentasi AquaFish Public API. API ini
                   memungkinkan peneliti, data scientist, dan sistem pihak ketiga
-                  untuk mengambil data timeseries waktu nyata dari kolam
+                  untuk mengambil data timeseries <em>realtime</em> dari kolam
                   akuakultur IoT eksperimental kami.
                 </p>
               </AnimatedSection>
@@ -172,7 +172,10 @@ export default function PublicDocs() {
 
           <hr className="border-slate-100" />
 
-          <section id="authentication" className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32">
+          <section
+            id="authentication"
+            className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32"
+          >
             <AnimatedSection direction="up">
               <h2 className="text-3xl font-bold tracking-tight">Autentikasi</h2>
               <p className="text-slate-600 text-base leading-relaxed mt-4">
@@ -230,7 +233,10 @@ export default function PublicDocs() {
 
           <hr className="border-slate-100" />
 
-          <section id="endpoints" className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32">
+          <section
+            id="endpoints"
+            className="space-y-6 sm:space-y-8 scroll-mt-24 sm:scroll-mt-32"
+          >
             <AnimatedSection direction="up">
               <h2 className="text-3xl font-bold tracking-tight">Endpoints</h2>
             </AnimatedSection>

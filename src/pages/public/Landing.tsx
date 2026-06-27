@@ -578,7 +578,7 @@ export default function Landing() {
                     <Activity className="w-6 h-6" />
                   </div>
                   <h3 className="text-2xl font-bold mb-4 text-slate-900">
-                    2. Penyerapan Waktu Nyata
+                    2. Penyerapan <em>Realtime</em>
                   </h3>
                   <p className="text-slate-500 leading-relaxed text-lg">
                     Setiap beberapa detik, ribuan paket data dikirim ke server
